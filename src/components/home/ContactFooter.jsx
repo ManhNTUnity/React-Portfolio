@@ -9,7 +9,7 @@ const ContactFooter = () => {
         {
             name: 'Email',
             icon: Mail,
-            url: 'mailto:doanquocviet02810@gmail.com',
+            url: 'mailto:nguyentienmanh692004@gmail.com',
             color: 'hover:text-purple-400',
             bgColor: 'hover:bg-purple-500/20',
             borderColor: 'hover:border-purple-500/50'
@@ -17,7 +17,7 @@ const ContactFooter = () => {
         {
             name: 'GitHub',
             icon: Github,
-            url: 'https://github.com/vietunitydev',
+            url: 'https://github.com/ManhNT-6',
             color: 'hover:text-gray-300',
             bgColor: theme === 'dark' ? 'hover:bg-gray-700' : 'hover:bg-gray-200',
             borderColor: theme === 'dark' ? 'hover:border-gray-600' : 'hover:border-gray-300'
@@ -33,7 +33,7 @@ const ContactFooter = () => {
         {
             name: 'Facebook',
             icon: Facebook,
-            url: 'https://facebook.com/doanviet027',
+            url: 'https://www.facebook.com/tien.manh.694',
             color: 'hover:text-blue-500',
             bgColor: 'hover:bg-blue-600/20',
             borderColor: 'hover:border-blue-600/50'
@@ -82,7 +82,7 @@ const ContactFooter = () => {
             <div className={`border-t ${theme === 'dark' ? 'border-gray-800' : 'border-gray-200'}`}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 py-4 sm:py-6">
                     <div className={`text-center ${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} text-xs sm:text-sm`}>
-                        © 2025 Doan Quoc Viet. All rights reserved.
+                        © 2026 Nguyen Tien Manh. All rights reserved.
                     </div>
                 </div>
             </div>

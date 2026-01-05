@@ -106,7 +106,7 @@ const Header = ({ onNavigate }) => {
 
                     {/* GitHub */}
                     <a
-                        href="https://github.com/vietunitydev"
+                        href="https://github.com/ManhNT-6"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={`w-10 h-10 rounded-full ${theme === 'dark' ? 'bg-gray-800 text-gray-400 hover:bg-gray-700' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'} flex items-center justify-center hover:text-white transition-colors`}
@@ -128,7 +128,7 @@ const Header = ({ onNavigate }) => {
 
                     {/* Facebook */}
                     <a
-                        href="https://facebook.com/doanviet.027"
+                        href="https://www.facebook.com/tien.manh.694"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={`w-10 h-10 rounded-full ${theme === 'dark' ? 'bg-gray-800 text-gray-400 hover:bg-gray-700' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'} flex items-center justify-center hover:text-white transition-colors`}
