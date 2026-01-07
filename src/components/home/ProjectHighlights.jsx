@@ -13,6 +13,18 @@ const ProjectHighlights = () => {
     const featuredProjects = [
         {
             id: 1,
+            title: 'Divine Intervention Chess',
+            description: 'Chess game with AI optimization, authentication systems, and multi-platform deployment (WebGL, Android, iOS).',
+            genre: 'Chess / Board Game',
+            teamSize: '5',
+            period: '07/2025 - now',
+            tech: ['Unity', 'PlayFab', 'Photon PUN', 'Facebook Auth'],
+            link: 'https://diinterplay.com',
+            gradient: 'from-blue-600 to-cyan-600'
+        },
+
+        {
+            id: 2,
             title: 'MetaRush',
             description: 'Battle Royale NFT game with Photon Quantum backend. Built UI systems, controller support, and camera effects.',
             genre: 'Battle Royale (NFT)',
@@ -21,17 +33,6 @@ const ProjectHighlights = () => {
             tech: ['Unity', 'C#', 'Photon Quantum', 'DOTween'],
             link: 'https://metarush.myria.com',
             gradient: 'from-purple-600 to-blue-600'
-        },
-        {
-            id: 2,
-            title: 'Divine Intervention Chess',
-            description: 'Chess game with AI optimization, authentication systems, and multi-platform deployment (WebGL, Android, iOS).',
-            genre: 'Chess / Board Game',
-            teamSize: '5',
-            period: '02/2025 - 08/2025',
-            tech: ['Unity', 'PlayFab', 'Photon PUN', 'Facebook Auth'],
-            link: 'https://diinterplay.com',
-            gradient: 'from-blue-600 to-cyan-600'
         },
         {
             id: 3,
@@ -128,7 +129,7 @@ const ProjectHighlights = () => {
         <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20 py-8 sm:py-10">
             <div className="text-center mb-8 sm:mb-12 md:mb-16">
                 <h2 className={`text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-4`}>
-                    Featured <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">Projects</span>
+                    <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent"> Featured Projects</span>
                 </h2>
             </div>
 

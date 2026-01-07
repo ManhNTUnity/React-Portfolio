@@ -46,7 +46,7 @@ const ContactFooter = () => {
             <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
                 <div className="text-center">
                     <h2 className={`text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-3`}>
-                        Connect <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">With Me</span>
+                        <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">Connect With Me</span>
                     </h2>
                     <p className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} text-sm sm:text-base md:text-lg mb-8 sm:mb-12 max-w-xl mx-auto px-4`}>
                         Let's collaborate and create something amazing together

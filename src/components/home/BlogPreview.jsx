@@ -122,7 +122,7 @@ const BlogPreview = () => {
         <section className={`max-w-7xl mx-auto px-4 sm:px-6 md:px-12 lg:px-20 py-8 sm:py-10 ${theme === 'dark' ? 'bg-gray-900/30' : 'bg-white/30'} backdrop-blur-sm`}>
             <div className="text-center mb-8 sm:mb-12 md:mb-16">
                 <h2 className={`text-xl sm:text-2xl md:text-3xl lg:text-4xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-4`}>
-                    My <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">Blog</span>
+                    <span className="bg-gradient-to-r from-purple-400 to-cyan-400 bg-clip-text text-transparent">My Blog</span>
                 </h2>
             </div>
 
