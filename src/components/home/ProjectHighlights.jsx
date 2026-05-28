@@ -14,10 +14,10 @@ const ProjectHighlights = () => {
         {
             id: 1,
             title: 'Divine Intervention Chess',
-            description: 'Chess game with AI optimization, authentication systems, and multi-platform deployment (WebGL, Android, iOS).',
+            description: 'Built UI components and core Puzzle mechanics for a multi-platform chess game. Implemented deployment pipelines for WebGL, Android, and iOS while utilizing robust design patterns.',
             genre: 'Chess / Board Game',
             teamSize: '5',
-            period: '07/2025 - now',
+            period: '09/2024 - 11/2025',
             tech: ['Unity', 'PlayFab', 'Photon PUN', 'Facebook Auth'],
             link: 'https://diinterplay.com',
             gradient: 'from-blue-600 to-cyan-600'
@@ -25,25 +25,25 @@ const ProjectHighlights = () => {
 
         {
             id: 2,
-            title: 'MetaRush',
-            description: 'Battle Royale NFT game with Photon Quantum backend. Built UI systems, controller support, and camera effects.',
-            genre: 'Battle Royale (NFT)',
-            teamSize: '20+',
-            period: '01/2024 - 02/2025',
-            tech: ['Unity', 'C#', 'Photon Quantum', 'DOTween'],
-            link: 'https://metarush.myria.com',
-            gradient: 'from-purple-600 to-blue-600'
+            title: 'HotDog Bush',
+            description: 'Maintained and optimized a popular time-management arcade game. Resolved critical stability issues, integrated IVMetrics for analytics, and collaborated on cross-platform debugging.',
+            genre: 'Arcade',
+            teamSize: '1',
+            period: '07/2025 - 10/2025',
+            tech: ['Unity', 'IVMetrics', 'IAP', 'AppLovin'],
+            link: 'https://play.google.com/store/apps/details?id=air.com.bigwigmedia.hotdogbush',
+            gradient: 'from-amber-500 to-red-600'
         },
         {
             id: 3,
-            title: 'Chess 2D',
-            description: 'Fullstack chess game with .NET backend, WebSocket server, and Unity frontend. Deployed with Docker & Nginx.',
-            genre: 'Chess / Board Game',
-            teamSize: 'Solo',
-            period: '05/2025 - 07/2025',
-            tech: ['Unity', '.NET 8', 'WebSocket', 'MongoDB', 'Docker'],
-            link: 'https://github.com/vietunitydev',
-            gradient: 'from-cyan-600 to-teal-600'
+            title: 'StrikerXR',
+            description: 'Developed NPC AI logic and state management for a Mixed Reality project. Implemented multiplayer synchronization ensuring consistent NPC behaviors across networked sessions.',
+            genre: 'Mixed Reality / Multiplayer',
+            teamSize: '3',
+            period: '02/2026 - 05/2026',
+            tech: ['Unity', 'Netcode (NGO)', 'MetaXR SDK'],
+            link: '#',  // gan link toi chi tiet du an
+            gradient: 'from-purple-600 to-fuchsia-600'
         },
     ];
 
