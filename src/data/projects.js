@@ -1,201 +1,214 @@
 export const projects = [
     {
         id: 1,
-        title: "Connect Animal",
-        year: "2023",
-        description: "A relaxing puzzle game where you match pairs of cute animals to clear the board within a time limit. Features engaging gameplay mechanics, daily rewards, and multi-language support for global accessibility.",
+        title: "Divine Intervention Chess",
+        year: "2024 - 2025",
+        description: "A multi-platform chess game featuring engaging puzzle modes, a comprehensive shop system, and cross-platform deployment.",
 
-        // New project overview fields
         mainTasks: [
-            "Implemented core gameplay mechanics and level progression system",
-            "Integrated Unity In-app Purchase and monetization features",
-            "Developed multi-language localization system",
-            "Optimized performance using Object Pooling patterns",
-            "Implemented PlayFab data storage and show leaderboard"
+            "Contributed to building UI components including Home, Profile, Shop, Gameplay, and Puzzle Leaderboard screens.",
+            "Implemented core logic and mechanics for the Puzzle mode.",
+            "Collaborated with the team to debug and troubleshoot complex gameplay mechanics.",
+            "Built and deployed game versions for WebGL (AWS hosting), Android, and iOS platforms."
         ],
-        teamSize: "1",
-        duration: "2 months (November 2023 - December 2023)",
-        platform: "Android, iOS",
+        teamSize: "5",
+        duration: "14 months (September 2024 - November 2025)",
+        platform: "WebGL, Android, iOS",
 
         features: [
-            "Level gameplay",
-            "Play time",
-            "Daily reward",
-            "Multi languages",
-            "Shop",
-            "Playfab Data Storage"
+            "Puzzle Mode & Leaderboards",
+            "Multi-platform Authentication",
+            "Cross-platform Support",
+            "Shop & Profile Systems"
         ],
         technologies: [
-            "Unity In-app Purchase",
-            "Lean Localization",
-            "Unity Ads",
-            "Playfab SDK"
+            "Unity, C#",
+            "Photon PUN",
+            "Facebook Auth, Google Auth, Apple Auth",
+            "PlayFab"
         ],
         designPatterns: [
-            "Object Pooling",
             "Singleton",
-            "Observer"
+            "Object Pooling",
+            "Observer",
+            "Factory",
+            "Strategy"
         ],
 
-        // Video support
-        videoUrl: "https://youtu.be/3mFkaV6rwME",
-        // videoUrl: "https://drive.google.com/file/d/1FzRtwqXFJCYZJuGOHFrBuWEnrWKf_8Xh/view?usp=share_link",
-        // or Google Drive: "https://drive.google.com/file/d/your_file_id/view"
+        // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
+        videoUrl: "",
 
-        // Screenshot configuration
-        screenshotColumns: 2,
+        screenshotColumns: 1, // Hoặc 2, tùy thuộc vào kích thước ảnh bạn muốn hiển thị
         screenshots: [
-            "/images/connect-animal/ima4.png",
-            "/images/connect-animal/ima2.png",
-            "/images/connect-animal/ima3.png",
-            "/images/connect-animal/ima1.png",
-            "/images/connect-animal/ima5.png",
-            "/images/connect-animal/ima6.png",
-            "/images/connect-animal/ima7.png",
-            "/images/connect-animal/ima8.png"
+            // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
+             "/images/divine-chess/divine-chess1.jpg",
+            // "/images/divine-chess/screenshot2.png"
         ]
     },
     {
         id: 2,
-        title: "Metarush",
-        year: "2024",
-        description: "Metarush is a free PC multiplayer platform battle royale. Challenge and compete in the metaverse obstacle courses, survival and final showdown with friends. Use power ups and special items in the game to make your way to the top to earn special rewards and unlock the full potential of your Metarushers!",
+        title: "HotDog Bush",
+        year: "2025",
+        description: "A classic time-management arcade game where players cook and serve hotdogs to customers. Optimized and maintained for modern mobile devices.",
 
         mainTasks: [
-            "Implemented game UI, include: Main screen, Setting screen, Game screen, Inventory screen.",
-            "Implemented camera effect, Camera sticks near walls to avoid clipping and enhance view.",
-            "Storage game settings: Display, Audio, Bind button on keyboard and controller.",
-            "Implemented audio manager.",
-            "Implemented see-through (X-ray) feature using Render Feature in Universal Render Pipeline (URP).",
-            "Implemented wireless controller support (Xbox Controller, PS4, PS5)"
+            "Investigated and resolved existing in-game issues to improve overall stability and user experience.",
+            "Integrated the IVMetrics plugin for tracking and analytics purposes.",
+            "Collaborated with team members to identify bugs, reproduce issues, and deliver timely fixes."
         ],
-        teamSize: "20+ (programmers, designers, 2D artist, 3D artist, Tester)",
-        duration: "12 months (February 2024 - February 2025)",
-        platform: "PC (Windows)",
+        teamSize: "Team",
+        duration: "3 months (July 2025 - October 2025)",
+        platform: "Android, iOS",
 
         features: [
-            "Multiplayer",
-            "Battle gameplay",
-            "Shop, NFT",
-            "Wireless Controller"
+            "Time-management gameplay",
+            "Resource and customer management",
+            "In-App Purchases (IAP)",
+            "Analytics Tracking"
         ],
         technologies: [
-            "Photon Quantum",
-            "Unity Engine",
-            "Blockchain Integration"
+            "Unity, C#",
+            "In-App Purchases (IAP)",
+            "AppLovin",
+            "IVMetrics"
         ],
         designPatterns: [
-            "Object Pooling",
-            "Singleton",
+            // Cập nhật design pattern nếu có
             "Observer",
-            "Factory"
+            "Singleton"
         ],
 
-        // videoUrl: "https://drive.google.com/file/d/11hdMA07hGL6Q3LfC_Zj2BDvuqlRNpJZu/view?usp=share_link",
-        screenshotColumns: 1,
+        // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
+        videoUrl: "",
+
+        screenshotColumns: 2,
         screenshots: [
-            "/images/metarush/metarush1.png",
-            "/images/metarush/metarush2.png",
-            "/images/metarush/metarush3.png",
-            "/images/metarush/metarush4.png",
-            "/images/metarush/metarush5.png",
-            "/images/metarush/metarush6.png",
+            // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
+            // "/images/hotdog-bush/screenshot1.png",
+            // "/images/hotdog-bush/screenshot2.png"
         ]
     },
     {
         id: 3,
-        title: "Multiplayer Battle Wizards",
-        year: "2025",
-        description: "An intense multiplayer battle game supporting up to 4 players per room. Players control powerful wizards with unique abilities in fast-paced magical combat.",
+        title: "StrikerXR",
+        year: "2026",
+        description: "A multiplayer Mixed Reality (MR) experience featuring synchronized NPC AI logic and networking optimization within the Meta Quest ecosystem.",
 
         mainTasks: [
-            "Designed and implemented spell casting system",
-            "Developed room-based multiplayer architecture",
-            "Created wizard character abilities and balancing",
-            "Implemented real-time combat synchronization"
+            "Developed NPC systems, including AI behavior logic and state management.",
+            "Implemented multiplayer synchronization for NPCs using Netcode for GameObjects.",
+            "Ensured consistent NPC behavior and interactions across networked sessions in a Mixed Reality environment."
         ],
-        teamSize: "1 developers",
-        duration: "2.5 months",
-        platform: "PC, Mobile, WebGL",
+        teamSize: "Team",
+        duration: "3 months (February 2026 - May 2026)",
+        platform: "Meta Quest (XR / MR)",
 
         features: [
-            "Multiplayer",
-            "Battle gameplay"
+            "Mixed Reality (MR) Environment",
+            "Synchronized AI Behaviors",
+            "Multiplayer Networking"
         ],
         technologies: [
-            "Photon PUN"
+            "Unity XR",
+            "C#",
+            "Netcode for GameObjects",
+            "MetaXR SDK"
         ],
         designPatterns: [
-            "Object Pooling",
+            "State Machine / Behavior Tree",
             "Singleton",
             "Observer"
         ],
 
-        videoUrl: "https://drive.google.com/file/d/11hdMA07hGL6Q3LfC_Zj2BDvuqlRNpJZu/view?usp=share_link",
-        screenshotColumns: 1,
+        // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
+        videoUrl: "",
+
+        screenshotColumns: 2,
         screenshots: [
-            "/images/battle-wizard/battle-wizard5.png",
-            "/images/battle-wizard/battle-wizard1.png",
-            "/images/battle-wizard/battle-wizard2.png",
-            "/images/battle-wizard/battle-wizard3.png",
-            "/images/battle-wizard/battle-wizard4.png",
-            "/images/battle-wizard/battle-wizard6.png",
-            "/images/battle-wizard/battle-wizard7.png",
-            "/images/battle-wizard/battle-wizard8.png",
+            // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
+            // "/images/strikerxr/screenshot1.png",
+            // "/images/strikerxr/screenshot2.png"
         ]
     },
     {
         id: 4,
-        title: "Multiplayer Chess",
+        title: "Infinity-Gunfight",
         year: "2025",
-        description: "A full-stack multiplayer chess game with comprehensive user management, matchmaking, and game history tracking. Built with modern web technologies and real-time communication.",
+        description: "A 2D top-down shooter game focusing on scalable AI behavior and collaborative team development.",
 
         mainTasks: [
-            "Developed full-stack architecture with .NET 8 backend",
-            "Implemented real-time multiplayer using WebSocket",
-            "Created user authentication and authorization system",
-            "Built matchmaking and room management features",
-            "Designed and implemented MongoDB data layer",
-            "Containerized application using Docker"
+            "Developed Enemy AI systems using Behavior Tree architecture, enabling scalable and modular behavior design.",
+            "Mentored team members and provided technical guidance across multiple gameplay features.",
+            "Assisted in task planning and work distribution to ensure efficient development progress.",
+            "Supported team members in resolving technical issues and improving code quality."
         ],
-        teamSize: "1 developers",
-        duration: "2 months (June 2025 - July 2025)",
-        platform: "Web Browser, Cross-platform",
+        teamSize: "4 (Team Lead Support)",
+        duration: "2 months (October 2025 - December 2025)",
+        platform: "PC",
 
         features: [
-            "Login/Register",
-            "Room, match making",
-            "Match History",
-            "Multiplayer",
-            "Turn base gameplay"
+            "Behavior Tree AI",
+            "Shooter Mechanics",
+            "Task Management & Team Collaboration"
         ],
         technologies: [
-            "Unity Engine",
-            "C# Programming languages",
-            ".NET 8",
-            ".NET Websocket",
-            ".NET Restfull API",
-            "Mongo Database",
-            "Docker",
-            "Newtonsoft.Json"
+            "Unity",
+            "C#"
         ],
         designPatterns: [
-            "Repository Pattern",
-            "Object Pooling",
+            "Behavior Tree",
             "Singleton",
-            "Observer"
+            "State Pattern"
         ],
 
-        videoUrl: "https://drive.google.com/file/d/1iQP_6LwJKu1L-UbNqMJdzVT_ofaW7R2d/view?usp=share_link",
-        screenshotColumns: 1,
+        // TODO: Cập nhật link video nếu có
+        videoUrl: "",
+
+        screenshotColumns: 2,
         screenshots: [
-            "/images/chess-server/chess1.png",
-            "/images/chess-server/chess2.png",
-            "/images/chess-server/chess3.png",
-            "/images/chess-server/chess4.png",
-            "/images/chess-server/chess5.png",
-            "/images/chess-server/chess6.png",
-            "/images/chess-server/chess7.png"
+            // TODO: Thêm đường dẫn ảnh
+            // "/images/infinity/screenshot1.png",
+        ]
+    },
+    {
+        id: 5,
+        title: "BallSortPuzzle",
+        year: "2025",
+        description: "A casual puzzle game featuring custom level-generation tools and integrated monetization features.",
+
+        mainTasks: [
+            "Implemented core game logic and user interactions for a puzzle game.",
+            "Built a custom CSV-parsing tool to auto-generate and manage levels efficiently.",
+            "Integrated monetization features using AdMob and Unity IAP SDKs."
+        ],
+        teamSize: "1",
+        duration: "1 month (June 2025 - July 2025)",
+        platform: "Android, iOS",
+
+        features: [
+            "CSV-based Level Generation",
+            "Puzzle Interactions",
+            "In-App Purchases (IAP)",
+            "Ad Integration"
+        ],
+        technologies: [
+            "Unity",
+            "C#",
+            "Google AdMob",
+            "Unity IAP"
+        ],
+        designPatterns: [
+            "Singleton",
+            "Factory"
+        ],
+
+        // TODO: Cập nhật link video nếu có
+        videoUrl: "",
+
+        screenshotColumns: 2,
+        screenshots: [
+            // TODO: Thêm đường dẫn ảnh
+            // "/images/ballsort/screenshot1.png",
         ]
     }
 ];
