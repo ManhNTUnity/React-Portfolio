@@ -1,7 +1,8 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Calendar, Clock, ArrowRight } from 'lucide-react';
+import { Calendar, ArrowRight } from 'lucide-react'; // Đã xóa Clock
 import { useTheme } from '../context/ThemeContext.jsx';
+import { blogPosts } from '../../data/blogPosts.js'; // Import dữ liệu thật
 
 const BlogPreview = () => {
     const navigate = useNavigate();
@@ -10,35 +11,8 @@ const BlogPreview = () => {
     const scrollContainerRef = useRef(null);
     const [isMobile, setIsMobile] = useState(false);
 
-    const latestBlogs = [
-        {
-            id: 1,
-            title: 'Optimizing Unity Game Performance: Best Practices',
-            excerpt: 'Learn essential techniques for improving game performance, from object pooling to memory management and draw call optimization.',
-            category: 'Performance',
-            date: '2025-10-15',
-            readTime: '8 min read',
-            gradient: 'from-purple-500 to-pink-500'
-        },
-        {
-            id: 2,
-            title: 'Building Multiplayer Games with Photon Quantum',
-            excerpt: 'A comprehensive guide to implementing real-time multiplayer features using Photon Quantum in Unity projects.',
-            category: 'Networking',
-            date: '2025-09-28',
-            readTime: '12 min read',
-            gradient: 'from-blue-500 to-cyan-500'
-        },
-        {
-            id: 3,
-            title: 'Design Patterns Every Unity Developer Should Know',
-            excerpt: 'Exploring Singleton, Object Pooling, Observer, and Factory patterns with practical Unity implementations.',
-            category: 'Architecture',
-            date: '2025-09-10',
-            readTime: '10 min read',
-            gradient: 'from-cyan-500 to-teal-500'
-        }
-    ];
+    // Sử dụng dữ liệu thật từ blogPosts
+    const latestBlogs = blogPosts;
 
     // Detect mobile screen
     useEffect(() => {
@@ -88,10 +62,8 @@ const BlogPreview = () => {
 
             if (Math.abs(diff) > swipeThreshold) {
                 if (diff > 0 && currentIndex < latestBlogs.length - 1) {
-                    // Swipe left - next
                     scrollToIndex(currentIndex + 1);
                 } else if (diff < 0 && currentIndex > 0) {
-                    // Swipe right - previous
                     scrollToIndex(currentIndex - 1);
                 }
             }
@@ -140,11 +112,11 @@ const BlogPreview = () => {
                         >
                             <div
                                 className={`group ${theme === 'dark' ? 'bg-gray-800/50' : 'bg-white'} backdrop-blur-sm rounded-2xl overflow-hidden border ${theme === 'dark' ? 'border-gray-700/50 hover:border-gray-600' : 'border-gray-200 hover:border-gray-300'} transition-all duration-300 cursor-pointer shadow-lg`}
-                                onClick={() => navigate(`/blogs/${blog.id}`)}
+                                onClick={() => navigate(`/blogs/${blog.slug || blog.id}`)}
                             >
                                 <div className="p-4">
                                     <span className={`inline-block px-2 py-1 ${theme === 'dark' ? 'bg-purple-500/20' : 'bg-purple-100'} text-purple-400 rounded-full text-xs font-semibold mb-2`}>
-                                        {blog.category}
+                                        {blog.tags && blog.tags[0] ? blog.tags[0] : 'Blog'}
                                     </span>
 
                                     <h3 className={`text-lg font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-2 group-hover:text-purple-400 transition-colors line-clamp-2`}>
@@ -158,12 +130,9 @@ const BlogPreview = () => {
                                     <div className={`flex items-center gap-3 text-xs ${theme === 'dark' ? 'text-gray-500' : 'text-gray-500'} mb-3`}>
                                         <div className="flex items-center gap-1">
                                             <Calendar className="w-3 h-3" />
-                                            {new Date(blog.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                                            {new Date(blog.publishedAt || blog.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
                                         </div>
-                                        <div className="flex items-center gap-1">
-                                            <Clock className="w-3 h-3" />
-                                            {blog.readTime}
-                                        </div>
+                                        {/* Đã xóa phần hiển thị Clock và readTime ở đây */}
                                     </div>
 
                                     <div className={`pt-3 border-t ${theme === 'dark' ? 'border-gray-700/50' : 'border-gray-200'}`}>
@@ -200,12 +169,12 @@ const BlogPreview = () => {
                     <div
                         key={blog.id}
                         className={`group ${theme === 'dark' ? 'bg-gray-800/50' : 'bg-white'} backdrop-blur-sm rounded-2xl overflow-hidden border ${theme === 'dark' ? 'border-gray-700/50 hover:border-gray-600' : 'border-gray-200 hover:border-gray-300'} transition-all duration-300 hover:transform hover:scale-105 cursor-pointer shadow-lg`}
-                        onClick={() => navigate(`/blogs/${blog.id}`)}
+                        onClick={() => navigate(`/blogs/${blog.slug || blog.id}`)}
                         style={{ animationDelay: `${index * 100}ms` }}
                     >
                         <div className="p-6">
                             <span className={`inline-block px-3 py-1 ${theme === 'dark' ? 'bg-purple-500/20' : 'bg-purple-100'} text-purple-400 rounded-full text-xs font-semibold mb-3`}>
-                                {blog.category}
+                                {blog.tags && blog.tags[0] ? blog.tags[0] : 'Blog'}
                             </span>
 
                             <h3 className={`text-xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-3 group-hover:text-purple-400 transition-colors line-clamp-2`}>
@@ -219,12 +188,9 @@ const BlogPreview = () => {
                             <div className={`flex items-center gap-4 text-xs ${theme === 'dark' ? 'text-gray-500' : 'text-gray-500'}`}>
                                 <div className="flex items-center gap-1">
                                     <Calendar className="w-4 h-4" />
-                                    {new Date(blog.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
+                                    {new Date(blog.publishedAt || blog.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}
                                 </div>
-                                <div className="flex items-center gap-1">
-                                    <Clock className="w-4 h-4" />
-                                    {blog.readTime}
-                                </div>
+                                {/* Đã xóa phần hiển thị Clock và readTime ở đây */}
                             </div>
 
                             <div className={`mt-4 pt-4 border-t ${theme === 'dark' ? 'border-gray-700/50' : 'border-gray-200'}`}>

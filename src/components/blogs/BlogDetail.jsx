@@ -1,6 +1,6 @@
 import {blogPosts} from "../../data/blogPosts.js";
 import {parseMarkdown, extractHeadings} from "../../hook/parseMarkdown.js";
-import { ArrowLeft, User, Clock, Calendar, Eye, Tag, List, X, ChevronRight, Type } from 'lucide-react';
+import { ArrowLeft, User, Calendar, Tag, List, X, ChevronRight, Type } from 'lucide-react'; // Đã xóa Clock và Eye
 import {useNavigate, useParams} from "react-router-dom";
 import BlogCard from "./BlogCard.jsx";
 import {useEffect, useState} from "react";
@@ -15,7 +15,7 @@ const BlogDetail = () => {
     const [headings, setHeadings] = useState([]);
     const [activeId, setActiveId] = useState("");
     const [showTOC, setShowTOC] = useState(false);
-    const [fontSize, setFontSize] = useState('sm'); // 'sm', 'base', 'lg', 'xl'
+    const [fontSize, setFontSize] = useState('sm');
     const [showFontMenu, setShowFontMenu] = useState(false);
 
     const fontSizes = {
@@ -68,7 +68,7 @@ const BlogDetail = () => {
         const element = document.getElementById(id);
         if (element) {
             element.scrollIntoView({ behavior: 'smooth', block: 'start' });
-            setShowTOC(false); // Close TOC on mobile after click
+            setShowTOC(false);
         }
     };
 
@@ -95,7 +95,7 @@ const BlogDetail = () => {
             ? 'bg-gradient-to-br from-gray-900 via-gray-800 to-gray-900'
             : 'bg-gradient-to-br from-gray-50 via-white to-gray-50'}`}>
 
-            {/* TOC Toggle Button (Both Mobile and Desktop) */}
+            {/* TOC Toggle Button */}
             {headings.length > 0 && (
                 <button
                     onClick={() => setShowTOC(!showTOC)}
@@ -106,7 +106,7 @@ const BlogDetail = () => {
                 </button>
             )}
 
-            {/* TOC Overlay (Both Mobile and Desktop) */}
+            {/* TOC Overlay */}
             {showTOC && (
                 <div
                     className="fixed inset-0 bg-black/50 z-30"
@@ -114,7 +114,7 @@ const BlogDetail = () => {
                 />
             )}
 
-            {/* TOC Panel (Both Mobile and Desktop) */}
+            {/* TOC Panel */}
             {headings.length > 0 && (
                 <div className={`fixed top-0 right-0 h-full w-80 sm:w-96 z-40 transition-transform duration-300 ${
                     showTOC ? 'translate-x-0' : 'translate-x-full'
@@ -122,7 +122,6 @@ const BlogDetail = () => {
                     <div className="p-6">
                         <div className="flex items-center justify-between mb-4">
                             <h3 className={`text-lg font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} flex items-center gap-2`}>
-                                {/*<List className="w-5 h-5 text-purple-400" />*/}
                                 Table of Contents
                             </h3>
                             <button
@@ -162,6 +161,14 @@ const BlogDetail = () => {
             )}
 
             <div className="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-12 md:py-16">
+                <button
+                    onClick={() => navigate('/blogs')}
+                    className="flex items-center gap-2 text-purple-400 hover:text-purple-300 transition-colors mb-6 sm:mb-8 group"
+                >
+                    <ArrowLeft className="w-4 h-4 sm:w-5 sm:h-5 group-hover:-translate-x-1 transition-transform" />
+                    <span className="text-sm sm:text-base">Back to Blog</span>
+                </button>
+
                 {/* Main Content */}
                 <article
                     className={`${theme === 'dark' ? 'bg-gray-800/50' : 'bg-white'} backdrop-blur-sm rounded-2xl border ${theme === 'dark' ? 'border-gray-700/50' : 'border-gray-200'} overflow-hidden shadow-xl ${fontSizes[fontSize].class}`}
@@ -171,14 +178,14 @@ const BlogDetail = () => {
                     <div className={`p-4 sm:p-6 md:p-8 border-b ${theme === 'dark' ? 'border-gray-700/50' : 'border-gray-200'}`}>
                         <div className="flex flex-wrap items-center justify-between gap-3 mb-3 sm:mb-4">
                             <div className="flex flex-wrap gap-2">
-                                {post.tags.map((tag, index) => (
+                                {post.tags && post.tags.map((tag, index) => (
                                     <span
                                         key={index}
                                         className={`px-2 sm:px-3 py-1 ${theme === 'dark' ? 'bg-purple-600/20 text-purple-300' : 'bg-purple-100 text-purple-600'} rounded-full font-semibold`}
                                         style={{ fontSize: '0.75em' }}
                                     >
-                                                #{tag}
-                                            </span>
+                                        #{tag}
+                                    </span>
                                 ))}
                             </div>
 
@@ -200,10 +207,7 @@ const BlogDetail = () => {
 
                                 {showFontMenu && (
                                     <>
-                                        <div
-                                            className="fixed inset-0 z-10"
-                                            onClick={() => setShowFontMenu(false)}
-                                        />
+                                        <div className="fixed inset-0 z-10" onClick={() => setShowFontMenu(false)} />
                                         <div className={`absolute right-0 mt-2 w-40 rounded-lg shadow-lg z-20 overflow-hidden ${
                                             theme === 'dark' ? 'bg-gray-800 border border-gray-700' : 'bg-white border border-gray-200'
                                         }`}>
@@ -216,12 +220,8 @@ const BlogDetail = () => {
                                                     }}
                                                     className={`w-full text-left px-4 py-2 transition-colors ${
                                                         fontSize === key
-                                                            ? theme === 'dark'
-                                                                ? 'bg-purple-600/20 text-purple-400'
-                                                                : 'bg-purple-100 text-purple-600'
-                                                            : theme === 'dark'
-                                                                ? 'text-gray-300 hover:bg-gray-700'
-                                                                : 'text-gray-700 hover:bg-gray-100'
+                                                            ? theme === 'dark' ? 'bg-purple-600/20 text-purple-400' : 'bg-purple-100 text-purple-600'
+                                                            : theme === 'dark' ? 'text-gray-300 hover:bg-gray-700' : 'text-gray-700 hover:bg-gray-100'
                                                     }`}
                                                     style={{ fontSize: '0.875em' }}
                                                 >
@@ -234,10 +234,7 @@ const BlogDetail = () => {
                             </div>
                         </div>
 
-                        <h1
-                            className={`font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-3 sm:mb-4`}
-                            style={{ fontSize: '2em' }}
-                        >
+                        <h1 className={`font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-3 sm:mb-4`} style={{ fontSize: '2em' }}>
                             {post.title}
                         </h1>
 
@@ -248,34 +245,16 @@ const BlogDetail = () => {
                             </div>
                             <div className="flex items-center gap-1 sm:gap-2">
                                 <Calendar className="w-3 h-3 sm:w-4 sm:h-4" />
-                                <span className="hidden sm:inline">{new Date(post.publishedAt).toLocaleDateString('en-US', {
-                                    year: 'numeric',
-                                    month: 'long',
-                                    day: 'numeric'
-                                })}</span>
-                                <span className="sm:hidden">{new Date(post.publishedAt).toLocaleDateString('en-US', {
-                                    year: 'numeric',
-                                    month: 'short',
-                                    day: 'numeric'
-                                })}</span>
+                                <span className="hidden sm:inline">{new Date(post.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })}</span>
+                                <span className="sm:hidden">{new Date(post.publishedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric' })}</span>
                             </div>
-                            <div className="flex items-center gap-1 sm:gap-2">
-                                <Clock className="w-3 h-3 sm:w-4 sm:h-4" />
-                                <span>{post.readTime}</span>
-                            </div>
-                            <div className="flex items-center gap-1 sm:gap-2">
-                                <Eye className="w-3 h-3 sm:w-4 sm:h-4" />
-                                <span>{post.views} views</span>
-                            </div>
+                            {/* Đã xóa hoàn toàn hai khối hiển thị Clock (readTime) và Eye (views) ở đây */}
                         </div>
                     </div>
 
                     {/* Content */}
                     <div className="p-4 sm:p-6 md:p-8">
-                        <div
-                            className="max-w-none"
-                            dangerouslySetInnerHTML={{ __html: parsedContent }}
-                        />
+                        <div className="max-w-none" dangerouslySetInnerHTML={{ __html: parsedContent }} />
                     </div>
 
                     {/* Footer */}
@@ -286,14 +265,10 @@ const BlogDetail = () => {
                                 <span className={`${theme === 'dark' ? 'text-white' : 'text-gray-900'} font-medium`} style={{ fontSize: '1em' }}>Tags:</span>
                             </div>
                             <div className="flex flex-wrap gap-2">
-                                {post.tags.map((tag, index) => (
-                                    <span
-                                        key={index}
-                                        className={`px-2 sm:px-3 py-1 ${theme === 'dark' ? 'bg-gray-700/50 text-gray-300' : 'bg-gray-200 text-gray-700'} rounded-full`}
-                                        style={{ fontSize: '0.875em' }}
-                                    >
-                                                {tag}
-                                            </span>
+                                {post.tags && post.tags.map((tag, index) => (
+                                    <span key={index} className={`px-2 sm:px-3 py-1 ${theme === 'dark' ? 'bg-gray-700/50 text-gray-300' : 'bg-gray-200 text-gray-700'} rounded-full`} style={{ fontSize: '0.875em' }}>
+                                        {tag}
+                                    </span>
                                 ))}
                             </div>
                         </div>
@@ -302,10 +277,7 @@ const BlogDetail = () => {
 
                 {/* Related Posts */}
                 <div className="mt-8 sm:mt-12">
-                    <h2
-                        className={`font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-4 sm:mb-6`}
-                        style={{ fontSize: '1.5em' }}
-                    >
+                    <h2 className={`font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-4 sm:mb-6`} style={{ fontSize: '1.5em' }}>
                         More Articles
                     </h2>
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
@@ -313,7 +285,7 @@ const BlogDetail = () => {
                             .filter(p => p.id !== post.id)
                             .slice(0, 2)
                             .map((relatedPost) => (
-                                <BlogCard key={relatedPost.id} post={relatedPost} onClick={() => navigate(`/blogs/${relatedPost.slug}`)} />
+                                <BlogCard key={relatedPost.id} post={relatedPost} onClick={() => navigate(`/blogs/${relatedPost.slug || relatedPost.id}`)} />
                             ))}
                     </div>
                 </div>
