@@ -1,47 +1,126 @@
 import React from 'react';
+import { Github, Linkedin, Facebook, Mail, Download } from 'lucide-react';
 import { useTheme } from '../context/ThemeContext.jsx';
 
 const HeroSection = () => {
     const { theme } = useTheme();
 
     return (
-        <section className="flex items-center justify-center px-4 sm:px-6 py-8 sm:py-10">
-            <div className="max-w-5xl mx-auto text-center">
-                {/* Avatar with effects - responsive sizing */}
-                <div className="mb-6 sm:mb-8 relative inline-block">
-                    <div className="w-24 h-24 sm:w-32 sm:h-32 md:w-40 md:h-40 rounded-full bg-gradient-to-r from-purple-500 via-blue-500 to-cyan-500 p-1 shadow-2xl">
-                        <div className={`w-full h-full rounded-full ${theme === 'dark' ? 'bg-gray-800' : 'bg-white'} flex items-center justify-center overflow-hidden`}>
-                            <img src={"/images/me.jpg"} alt={"avatar"} className="w-full h-full object-cover"/>
+        <section className="max-w-7xl mx-auto px-6 pt-10 pb-8 md:pt-12 md:pb12">
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                {/* CỘT TRÁI: LỜI CHÀO */}
+                <div className="order-2 lg:order-1 text-left">
+                    <h1 className={`text-4xl md:text-6xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} mb-4`}>
+                        Hello, <br />
+                        This is <span className="text-purple-500">Nguyen Tien Manh</span>, I'm a
+                        <span className="text-cyan-400"> Unity Game Developer</span>.
+                    </h1>
+
+                    {/* Social Icons */}
+                    <div className="flex gap-5 mb-8 mt-6">
+                        <a href="https://github.com/ManhNT-6" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Github size={28} /></a>
+                        <a href="https://www.linkedin.com/in/doanviet27204/" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Linkedin size={28} /></a>
+                        <a href="https://www.facebook.com/tien.manh.694" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Facebook size={28} /></a>
+                        <a href="mailto:nguyentienmanh692004@gmail.com" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Mail size={28} /></a>
+                    </div>
+
+                    <div className="flex flex-wrap gap-4">
+                        <button className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-8 py-3 rounded-full font-bold hover:shadow-[0_0_20px_rgba(147,51,234,0.5)] transition-all">
+                            CONTACT ME
+                        </button>
+                        <button className="border-2 border-cyan-500 text-cyan-500 px-8 py-3 rounded-full font-bold hover:bg-cyan-500 hover:text-white transition-all flex items-center gap-2">
+                            GET RESUME <Download size={18} />
+                        </button>
+                    </div>
+                </div>
+
+                {/* CỘT PHẢI: CODE BOX */}
+                <div className="order-1 lg:order-2">
+                    <div className={`w-full rounded-xl border ${theme === 'dark' ? 'bg-[#0d1117] border-gray-700' : 'bg-gray-100 border-gray-300'} shadow-2xl overflow-hidden font-mono text-sm md:text-base`}>
+                        {/* Header của Code Editor */}
+                        <div className={`flex gap-2 px-4 py-3 border-b ${theme === 'dark' ? 'border-gray-700 bg-gray-800/50' : 'border-gray-300 bg-gray-200/50'}`}>
+                            <div className="w-3 h-3 rounded-full bg-red-500"></div>
+                            <div className="w-3 h-3 rounded-full bg-yellow-500"></div>
+                            <div className="w-3 h-3 rounded-full bg-green-500"></div>
+                        </div>
+
+                        {/* Nội dung Code (C# Unity Best Practice) */}
+                        <div className="p-4 sm:p-6 overflow-x-auto leading-relaxed">
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">1</span>
+                                <p><span className="text-pink-500 font-bold">using</span> <span className="text-cyan-400">UnityEngine</span>;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">2</span>
+                                <p></p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">3</span>
+                                <p><span className="text-pink-500 font-bold">public class</span> <span className="text-green-400 font-bold">Developer</span> : <span className="text-green-400 font-bold">MonoBehaviour</span></p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">4</span>
+                                <p>&#123;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">5</span>
+                                <p className="pl-4 font-bold">
+                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private string</span> <span className="text-white">developerName</span> = <span className="text-yellow-300">"Nguyen Tien Manh"</span>;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">6</span>
+                                <p className="pl-4 font-bold">
+                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private string</span>[] <span className="text-white">skills</span> = &#123;
+                                    <span className="text-yellow-300">"Unity"</span>, <span className="text-yellow-300">"C#"</span>, <span className="text-yellow-300">".NET"</span>, <span className="text-yellow-300">"XR"</span>
+                                    &#125;;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">7</span>
+                                <p className="pl-4 font-bold">
+                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private bool</span> <span className="text-white">isHardWorker</span> = <span className="text-orange-400">true</span>;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">8</span>
+                                <p className="pl-4 font-bold">
+                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private bool</span> <span className="text-white">isProblemSolver</span> = <span className="text-orange-400">true</span>;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">9</span>
+                                <p></p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">10</span>
+                                <p className="pl-4 font-bold">
+                                    <span className="text-pink-500">public bool</span> <span className="text-blue-400">IsHireable</span>()
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">11</span>
+                                <p className="pl-4 font-bold">&#123;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">12</span>
+                                <p className="pl-8 font-bold">
+                                    <span className="text-pink-500">return</span> isHardWorker && isProblemSolver && skills.Length >= <span className="text-orange-400">4</span>;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">13</span>
+                                <p className="pl-4 font-bold">&#125;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">14</span>
+                                <p>&#125;</p>
+                            </div>
                         </div>
                     </div>
-                    <div className="absolute -bottom-1 -right-1 sm:-bottom-2 sm:-right-2 bg-green-500 w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 rounded-full flex items-center justify-center shadow-lg">
-                        <div className="w-3 h-3 sm:w-3.5 sm:h-3.5 md:w-4 md:h-4 bg-white rounded-full animate-pulse"></div>
-                    </div>
                 </div>
 
-                {/* Title - responsive text */}
-                <h2 className={`text-lg sm:text-xl md:text-2xl text-transparent bg-clip-text bg-gradient-to-r from-purple-300 to-blue-300 mb-4 sm:mb-6 font-semibold px-4`}>
-                    Unity Game Developer
-                </h2>
-
-                {/* Description - responsive text */}
-                <p className={`${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'} text-sm sm:text-base md:text-lg leading-relaxed max-w-2xl mx-auto mb-6 sm:mb-8 px-4`}>
-                    Fourth-year IT student at PTIT with <span className="text-purple-400 font-semibold">1+ years of Unity experience</span>.
-                    Strong in gameplay programming, system design, and solving complex technical challenges.
-                    Aspiring to become a <span className="text-cyan-400 font-semibold">Tech Lead</span>, driving technical direction and building scalable game systems.
-                </p>
-
-                {/* Stats - responsive layout */}
-                <div className="flex justify-center gap-6 sm:gap-8 mb-2 flex-wrap px-4">
-                    <div className="text-center">
-                        <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-purple-400">1+</div>
-                        <div className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} text-xs sm:text-sm`}>Years Experience</div>
-                    </div>
-                    <div className="text-center">
-                        <div className="text-2xl sm:text-3xl md:text-4xl font-bold text-blue-400">10+</div>
-                        <div className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} text-xs sm:text-sm`}>Projects Completed</div>
-                    </div>
-                </div>
             </div>
         </section>
     );
