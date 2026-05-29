@@ -42,7 +42,12 @@ export const projects = [
         screenshots: [
             // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
              "/images/divine-chess/divine-chess1.jpg",
-            // "/images/divine-chess/screenshot2.png"
+             "/images/divine-chess/divine-chess2.PNG",
+             "/images/divine-chess/divine-chess3.PNG",
+             "/images/divine-chess/divine-chess4.PNG",
+             "/images/divine-chess/divine-chess5.PNG",
+             "/images/divine-chess/divine-chess8.PNG",
+             "/images/divine-chess/divine-chess9.PNG"
         ]
     },
     {
@@ -81,11 +86,14 @@ export const projects = [
         // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
         videoUrl: "",
 
-        screenshotColumns: 2,
+        screenshotColumns: 1,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
-            // "/images/hotdog-bush/screenshot1.png",
-            // "/images/hotdog-bush/screenshot2.png"
+            "/images/hotdog-bush/hotdog-bush1.PNG",
+            "/images/hotdog-bush/hotdog-bush2.PNG",
+            "/images/hotdog-bush/hotdog-bush3.PNG",
+            "/images/hotdog-bush/hotdog-bush4.PNG",
+            "/images/hotdog-bush/hotdog-bush5.PNG"
         ]
     },
     {
@@ -123,7 +131,7 @@ export const projects = [
         // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
         videoUrl: "",
 
-        screenshotColumns: 2,
+        screenshotColumns: 1,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
             // "/images/strikerxr/screenshot1.png",
@@ -164,7 +172,7 @@ export const projects = [
         // TODO: Cập nhật link video nếu có
         videoUrl: "",
 
-        screenshotColumns: 2,
+        screenshotColumns: 1,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh
             // "/images/infinity/screenshot1.png",
