@@ -42,8 +42,9 @@ const ProjectHighlights = () => {
             teamSize: '3',
             period: '02/2026 - 05/2026',
             tech: ['Unity', 'Netcode (NGO)', 'MetaXR SDK'],
-            link: '#',  // gan link toi chi tiet du an
-            gradient: 'from-purple-600 to-fuchsia-600'
+            link: '/projects/3',
+            gradient: 'from-purple-600 to-fuchsia-600',
+            isInternal: true
         },
     ];
 
@@ -152,14 +153,29 @@ const ProjectHighlights = () => {
                                         <h3 className={`text-lg font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} group-hover:text-purple-400 transition-colors`}>
                                             {project.title}
                                         </h3>
-                                        <a
-                                            href={project.link}
-                                            target="_blank"
-                                            rel="noopener noreferrer"
-                                            className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
-                                        >
-                                            <ExternalLink className="w-5 h-5" />
-                                        </a>
+                                        {project.isInternal ? (
+                                            <button
+                                                onClick={(e) => {
+                                                    e.stopPropagation();
+                                                    navigate(project.link);
+                                                }}
+                                                className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
+                                                title="View Project Details"
+                                            >
+                                                <ExternalLink className="w-5 h-5" />
+                                            </button>
+                                        ) : (
+                                            <a
+                                                href={project.link}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                onClick={(e) => e.stopPropagation()}
+                                                className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
+                                                title="Visit external link"
+                                            >
+                                                <ExternalLink className="w-5 h-5" />
+                                            </a>
+                                        )}
                                     </div>
 
                                     <div className="text-xs text-purple-400 font-semibold mb-2">
@@ -233,14 +249,29 @@ const ProjectHighlights = () => {
                                 <h3 className={`text-xl font-bold ${theme === 'dark' ? 'text-white' : 'text-gray-900'} group-hover:text-purple-400 transition-colors`}>
                                     {project.title}
                                 </h3>
-                                <a
-                                    href={project.link}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
-                                >
-                                    <ExternalLink className="w-5 h-5" />
-                                </a>
+                                {project.isInternal ? (
+                                    <button
+                                        onClick={(e) => {
+                                            e.stopPropagation(); // Ngăn không cho click nhầm vào thẻ cha
+                                            navigate(project.link);
+                                        }}
+                                        className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
+                                        title="View Project Details"
+                                    >
+                                        <ExternalLink className="w-5 h-5" />
+                                    </button>
+                                ) : (
+                                    <a
+                                        href={project.link}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        onClick={(e) => e.stopPropagation()}
+                                        className={`${theme === 'dark' ? 'text-gray-400' : 'text-gray-600'} hover:text-purple-400 transition-colors`}
+                                        title="Visit external link"
+                                    >
+                                        <ExternalLink className="w-5 h-5" />
+                                    </a>
+                                )}
                             </div>
 
                             <div className="text-sm text-purple-400 font-semibold mb-3">

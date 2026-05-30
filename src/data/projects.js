@@ -61,7 +61,7 @@ export const projects = [
             "Integrated the IVMetrics plugin for tracking and analytics purposes.",
             "Collaborated with team members to identify bugs, reproduce issues, and deliver timely fixes."
         ],
-        teamSize: "Team",
+        teamSize: "1",
         duration: "3 months (July 2025 - October 2025)",
         platform: "Android, iOS",
 
@@ -100,14 +100,16 @@ export const projects = [
         id: 3,
         title: "StrikerXR",
         year: "2026",
-        description: "A multiplayer Mixed Reality (MR) experience featuring synchronized NPC AI logic and networking optimization within the Meta Quest ecosystem.",
+        description: "The Mixed Reality project was developed during my time working at Viettel High Tech (VHT). " +
+            "Due to military security reasons, I cannot publicly share images and source code. " +
+            "My main responsibilities focused on building AI logic for NPCs, managing State, and synchronizing Multiplayer (Netcode NGO) to ensure consistency in the network environment.",
 
         mainTasks: [
             "Developed NPC systems, including AI behavior logic and state management.",
             "Implemented multiplayer synchronization for NPCs using Netcode for GameObjects.",
             "Ensured consistent NPC behavior and interactions across networked sessions in a Mixed Reality environment."
         ],
-        teamSize: "Team",
+        teamSize: "3",
         duration: "3 months (February 2026 - May 2026)",
         platform: "Meta Quest (XR / MR)",
 
@@ -134,7 +136,7 @@ export const projects = [
         screenshotColumns: 1,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
-            // "/images/strikerxr/screenshot1.png",
+            "/images/strikerXR/strikerXR1.webp",
             // "/images/strikerxr/screenshot2.png"
         ]
     },
