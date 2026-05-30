@@ -106,7 +106,7 @@ const Header = ({ onNavigate }) => {
 
                     {/* GitHub */}
                     <a
-                        href="https://github.com/ManhNT-6"
+                        href="https://github.com/ManhNTUnityDev"
                         target="_blank"
                         rel="noopener noreferrer"
                         className={`w-10 h-10 rounded-full ${theme === 'dark' ? 'bg-gray-800 text-gray-400 hover:bg-gray-700' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'} flex items-center justify-center hover:text-white transition-colors`}

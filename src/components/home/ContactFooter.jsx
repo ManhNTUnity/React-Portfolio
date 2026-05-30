@@ -17,7 +17,7 @@ const ContactFooter = () => {
         {
             name: 'GitHub',
             icon: Github,
-            url: 'https://github.com/ManhNT-6',
+            url: 'https://github.com/ManhNTUnityDev',
             color: 'hover:text-gray-300',
             bgColor: theme === 'dark' ? 'hover:bg-gray-700' : 'hover:bg-gray-200',
             borderColor: theme === 'dark' ? 'hover:border-gray-600' : 'hover:border-gray-300'
