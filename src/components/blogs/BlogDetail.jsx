@@ -99,7 +99,7 @@ const BlogDetail = () => {
             {headings.length > 0 && (
                 <button
                     onClick={() => setShowTOC(!showTOC)}
-                    className={`fixed top-6 right-6 z-40 ${theme === 'dark' ? 'bg-gray-800 hover:bg-gray-900' : 'bg-gray-200 hover:bg-gray-300'} ${theme === 'dark' ? 'text-white' : 'text-gray-900'} p-1.5 sm:p-2.5 rounded-full shadow-lg transition-all`}
+                    className={`fixed bottom-8 right-6 z-50 ${theme === 'dark' ? 'bg-purple-600 hover:bg-purple-700' : 'bg-purple-600 hover:bg-purple-700'} text-white p-3 sm:p-4 rounded-full shadow-[0_0_15px_rgba(147,51,234,0.5)] transition-all hover:scale-110`}
                     aria-label="Toggle Table of Contents"
                 >
                     {showTOC ? <X className="w-5 h-5 sm:w-6 sm:h-6" /> : <List className="w-5 h-5 sm:w-6 sm:h-6" />}
@@ -109,14 +109,14 @@ const BlogDetail = () => {
             {/* TOC Overlay */}
             {showTOC && (
                 <div
-                    className="fixed inset-0 bg-black/50 z-30"
+                    className="fixed inset-0 bg-black/50 z-60"
                     onClick={() => setShowTOC(false)}
                 />
             )}
 
             {/* TOC Panel */}
             {headings.length > 0 && (
-                <div className={`fixed top-0 right-0 h-full w-80 sm:w-96 z-40 transition-transform duration-300 ${
+                <div className={`fixed top-0 right-0 h-full w-80 sm:w-96 z-[70] transition-transform duration-300 ${
                     showTOC ? 'translate-x-0' : 'translate-x-full'
                 } ${theme === 'dark' ? 'bg-gray-800' : 'bg-white'} shadow-2xl overflow-y-auto`}>
                     <div className="p-6">

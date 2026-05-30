@@ -31,6 +31,10 @@ const Layout = ({ children }) => {
         return () => window.removeEventListener('scroll', handleScroll);
     }, []);
 
+    useEffect(() => {
+        window.scrollTo(0, 0);
+    }, [location.pathname]);
+
     return (
         <div className={`min-h-screen ${theme === 'dark' ? 'bg-[#0d1117] text-white' : 'bg-gray-50 text-gray-900'} transition-colors duration-300`}>
 

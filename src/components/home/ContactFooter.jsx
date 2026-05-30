@@ -41,7 +41,7 @@ const ContactFooter = () => {
     ];
 
     return (
-        <footer className={`${theme === 'dark' ? 'bg-gray-900/50' : 'bg-gray-100/50'} backdrop-blur-sm border-t ${theme === 'dark' ? 'border-gray-800' : 'border-gray-200'}`}>
+        <footer id="contact-footer" className={`${theme === 'dark' ? 'bg-gray-900/50' : 'bg-gray-100/50'} backdrop-blur-sm border-t ${theme === 'dark' ? 'border-gray-800' : 'border-gray-200'}`}>
             {/* Contact Section */}
             <div className="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16">
                 <div className="text-center">

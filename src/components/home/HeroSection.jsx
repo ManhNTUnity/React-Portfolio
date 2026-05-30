@@ -26,12 +26,30 @@ const HeroSection = () => {
                     </div>
 
                     <div className="flex flex-wrap gap-4">
-                        <button className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-8 py-3 rounded-full font-bold hover:shadow-[0_0_20px_rgba(147,51,234,0.5)] transition-all">
+                        {/* NÚT CONTACT ME - Cuộn xuống Footer */}
+                        <button
+                            onClick={() => {
+                                const footer = document.getElementById('contact-footer');
+                                if (footer) {
+                                    footer.scrollIntoView({ behavior: 'smooth' });
+                                } else {
+                                    // Fallback cuộn xuống đáy trang nếu không tìm thấy ID
+                                    window.scrollTo({ top: document.body.scrollHeight, behavior: 'smooth' });
+                                }
+                            }}
+                            className="bg-gradient-to-r from-purple-600 to-blue-600 text-white px-8 py-3 rounded-full font-bold hover:shadow-[0_0_20px_rgba(147,51,234,0.5)] transition-all"
+                        >
                             CONTACT ME
                         </button>
-                        <button className="border-2 border-cyan-500 text-cyan-500 px-8 py-3 rounded-full font-bold hover:bg-cyan-500 hover:text-white transition-all flex items-center gap-2">
+
+                        {/* NÚT GET RESUME - Tải file CV */}
+                        <a
+                            href="/cv/Nguyen_Tien_Manh_CV.pdf"
+                            download="Nguyen_Tien_Manh_CV.pdf"
+                            className="border-2 border-cyan-500 text-cyan-500 px-8 py-3 rounded-full font-bold hover:bg-cyan-500 hover:text-white transition-all flex items-center gap-2"
+                        >
                             GET RESUME <Download size={18} />
-                        </button>
+                        </a>
                     </div>
                 </div>
 
