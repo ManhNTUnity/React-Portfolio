@@ -20,7 +20,7 @@ const HeroSection = () => {
                     {/* Social Icons */}
                     <div className="flex gap-5 mb-8 mt-6">
                         <a href="https://github.com/ManhNT-6" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Github size={28} /></a>
-                        <a href="https://www.linkedin.com/in/doanviet27204/" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Linkedin size={28} /></a>
+                        <a href="https://www.linkedin.com/in/tienmanh694/" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Linkedin size={28} /></a>
                         <a href="https://www.facebook.com/tien.manh.694" target="_blank" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Facebook size={28} /></a>
                         <a href="mailto:nguyentienmanh692004@gmail.com" className="text-gray-400 hover:text-purple-400 transition-all hover:scale-110"><Mail size={28} /></a>
                     </div>

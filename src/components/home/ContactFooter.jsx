@@ -25,7 +25,7 @@ const ContactFooter = () => {
         {
             name: 'LinkedIn',
             icon: Linkedin,
-            url: 'https://www.linkedin.com/in/doanviet27204/',
+            url: 'https://www.linkedin.com/in/tienmanh694/',
             color: 'hover:text-blue-400',
             bgColor: 'hover:bg-blue-500/20',
             borderColor: 'hover:border-blue-500/50'
