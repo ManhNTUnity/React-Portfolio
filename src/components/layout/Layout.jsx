@@ -14,7 +14,7 @@ const Layout = ({ children }) => {
         { name: 'PROJECTS', path: '/projects' },
         { name: 'BLOGS', path: '/blogs' },
         { name: 'ARCHIVES', path: '/archives' },
-        { name: 'ABOUT', path: '/about' },
+        { name: 'ABOUT', path: '/aboutme' },
     ];
 
     // Lắng nghe sự kiện cuộn chuột để đổi màu Navbar

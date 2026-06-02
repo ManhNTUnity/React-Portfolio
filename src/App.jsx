@@ -4,6 +4,7 @@ import Layout from './components/layout/Layout.jsx';
 import HomePage from './pages/HomePage';
 import ProjectsPage from './pages/ProjectsPage';
 import BlogPage from './pages/BlogPage';
+import AboutMePage from "./pages/AboutMePage.jsx";
 import ProjectDetail from './components/projects/ProjectDetail.jsx';
 import BlogDetail from './components/blogs/BlogDetail.jsx';
 import {ThemeProvider} from "./components/context/ThemeContext.jsx";
@@ -21,6 +22,7 @@ const App = () => {
                         <Route path="/projects/:id" element={<ProjectDetail />} />
                         <Route path="/blogs" element={<BlogPage />} />
                         <Route path="/blogs/:slug" element={<BlogDetail />} />
+                        <Route path="/aboutme" element={<AboutMePage />} />
                     </Routes>
                 </Layout>
             </Router>
