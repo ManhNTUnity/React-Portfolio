@@ -36,7 +36,7 @@ export const projects = [
         ],
 
         // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
-        videoUrl: "",
+        videoUrl: "https://drive.google.com/file/d/19dlTtcWri3lR-pSK03DsY9w4BfiUBQ1u/view?usp=sharing",
 
         screenshotColumns: 1, // Hoặc 2, tùy thuộc vào kích thước ảnh bạn muốn hiển thị
         screenshots: [
@@ -84,7 +84,7 @@ export const projects = [
         ],
 
         // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
-        videoUrl: "",
+        videoUrl: "https://drive.google.com/file/d/1lda8GxibuT5ZXV1Xpl2tpAePHi-JMnkm/view?usp=sharing",
 
         screenshotColumns: 1,
         screenshots: [
@@ -172,12 +172,19 @@ export const projects = [
         ],
 
         // TODO: Cập nhật link video nếu có
-        videoUrl: "",
+        videoUrl: "https://drive.google.com/file/d/1r3KbD03P1XsYWJifljIDIUWyvDE1vKlU/view?usp=sharing",
 
         screenshotColumns: 1,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh
-            // "/images/infinity/screenshot1.png",
+            "/images/infinity-gunfight/infinity-gunfight1.png",
+            "/images/infinity-gunfight/infinity-gunfight9.png",
+            "/images/infinity-gunfight/infinity-gunfight4.png",
+            "/images/infinity-gunfight/infinity-gunfight5.png",
+            "/images/infinity-gunfight/infinity-gunfight6.png",
+            "/images/infinity-gunfight/infinity-gunfight8.png",
+            "/images/infinity-gunfight/infinity-gunfight2.png",
+            "/images/infinity-gunfight/infinity-gunfight3.png",
         ]
     },
     {
@@ -213,12 +220,21 @@ export const projects = [
         ],
 
         // TODO: Cập nhật link video nếu có
-        videoUrl: "",
+        videoUrl: "https://drive.google.com/file/d/1QpoUXRpAFPMiZ72uGD7SsVBHzGVz2Rs4/view?usp=sharing",
 
         screenshotColumns: 2,
         screenshots: [
             // TODO: Thêm đường dẫn ảnh
-            // "/images/ballsort/screenshot1.png",
+            "/images/ballsort/ballsort5.jpg",
+            "/images/ballsort/ballsort11.jpg",
+            "/images/ballsort/ballsort7.jpg",
+            "/images/ballsort/ballsort8.jpg",
+            "/images/ballsort/ballsort9.jpg",
+            "/images/ballsort/ballsort10.jpg",
+            "/images/ballsort/ballsort1.jpg",
+            "/images/ballsort/ballsort2.jpg",
+            "/images/ballsort/ballsort3.jpg",
+            "/images/ballsort/ballsort4.jpg",
         ]
     }
 ];
