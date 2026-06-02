@@ -13,7 +13,7 @@ const Layout = ({ children }) => {
         { name: 'HOME', path: '/' },
         { name: 'PROJECTS', path: '/projects' },
         { name: 'BLOGS', path: '/blogs' },
-        { name: 'ARCHIVES', path: '/archives' },
+        //{ name: 'ARCHIVES', path: '/archives' },
         { name: 'ABOUT', path: '/aboutme' },
     ];
 

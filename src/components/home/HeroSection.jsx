@@ -63,7 +63,7 @@ const HeroSection = () => {
                             <div className="w-3 h-3 rounded-full bg-green-500"></div>
                         </div>
 
-                        {/* Nội dung Code (C# Unity Best Practice) */}
+                        {/* Nội dung Code (C# OOP & Inheritance Style) */}
                         <div className="p-4 sm:p-6 overflow-x-auto leading-relaxed">
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">1</span>
@@ -75,7 +75,7 @@ const HeroSection = () => {
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">3</span>
-                                <p><span className="text-pink-500 font-bold">public class</span> <span className="text-green-400 font-bold">Developer</span> : <span className="text-green-400 font-bold">MonoBehaviour</span></p>
+                                <p><span className="text-pink-500 font-bold">public class</span> <span className="text-green-400 font-bold">ManhUnityDev</span> : <span className="text-green-400 font-bold">GameDeveloper</span></p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">4</span>
@@ -84,47 +84,45 @@ const HeroSection = () => {
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">5</span>
                                 <p className="pl-4 font-bold">
-                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private string</span> <span className="text-white">developerName</span> = <span className="text-yellow-300">"Nguyen Tien Manh"</span>;
-                                </p>
-                            </div>
-                            <div className="flex gap-4">
-                                <span className="text-gray-500 text-right select-none w-6">6</span>
-                                <p className="pl-4 font-bold">
-                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private string</span>[] <span className="text-white">skills</span> = &#123;
-                                    <span className="text-yellow-300">"Unity"</span>, <span className="text-yellow-300">"C#"</span>, <span className="text-yellow-300">".NET"</span>, <span className="text-yellow-300">"XR"</span>
+                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private string</span>[] <span className="text-white">techStack</span> = &#123;
+                                    <span className="text-yellow-300">"Unity"</span>, <span className="text-yellow-300">"C#"</span>, <span className="text-yellow-300">"Netcode"</span>, <span className="text-yellow-300">"MetaXR"</span>
                                     &#125;;
                                 </p>
                             </div>
                             <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">6</span>
+                                <p></p>
+                            </div>
+                            <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">7</span>
                                 <p className="pl-4 font-bold">
-                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private bool</span> <span className="text-white">isHardWorker</span> = <span className="text-orange-400">true</span>;
+                                    <span className="text-pink-500">private void</span> <span className="text-blue-400">Start</span>()
                                 </p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">8</span>
-                                <p className="pl-4 font-bold">
-                                    [<span className="text-green-400">SerializeField</span>] <span className="text-pink-500">private bool</span> <span className="text-white">isProblemSolver</span> = <span className="text-orange-400">true</span>;
-                                </p>
+                                <p className="pl-4 font-bold">&#123;</p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">9</span>
-                                <p></p>
+                                <p className="pl-8 font-bold text-gray-400 italic">// Inherited properties from GameDeveloper</p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">10</span>
-                                <p className="pl-4 font-bold">
-                                    <span className="text-pink-500">public bool</span> <span className="text-blue-400">IsHireable</span>()
+                                <p className="pl-8 font-bold">
+                                    DeveloperName = <span className="text-yellow-300">"Nguyen Tien Manh"</span>;
                                 </p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">11</span>
-                                <p className="pl-4 font-bold">&#123;</p>
+                                <p className="pl-8 font-bold">
+                                    IsPassionate = <span className="text-orange-400">true</span>;
+                                </p>
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">12</span>
                                 <p className="pl-8 font-bold">
-                                    <span className="text-pink-500">return</span> isHardWorker && isProblemSolver && skills.Length >= <span className="text-orange-400">4</span>;
+                                    IsProblemSolver = <span className="text-orange-400">true</span>;
                                 </p>
                             </div>
                             <div className="flex gap-4">
@@ -133,6 +131,30 @@ const HeroSection = () => {
                             </div>
                             <div className="flex gap-4">
                                 <span className="text-gray-500 text-right select-none w-6">14</span>
+                                <p></p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">15</span>
+                                <p className="pl-4 font-bold">
+                                    <span className="text-pink-500">public override bool</span> <span className="text-blue-400">IsHireable</span>()
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">16</span>
+                                <p className="pl-4 font-bold">&#123;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">17</span>
+                                <p className="pl-8 font-bold">
+                                    <span className="text-pink-500">return</span> IsPassionate && IsProblemSolver && techStack.Length >= <span className="text-orange-400">4</span>;
+                                </p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">18</span>
+                                <p className="pl-4 font-bold">&#125;</p>
+                            </div>
+                            <div className="flex gap-4">
+                                <span className="text-gray-500 text-right select-none w-6">19</span>
                                 <p>&#125;</p>
                             </div>
                         </div>
