@@ -17,7 +17,7 @@ const About = () => {
         {
             year: '2026',
             title: 'XR & Enterprise Dev (VHT)',
-            description: 'Interned at Viettel High Tech (VHT). Participated in developing the StrikeXR project, focusing on AI behavior trees for NPCs, state management, and multiplayer synchronization using Netcode for GameObjects (NGO).'
+            description: 'Interned at Viettel High Tech (02/2026 - 05/2026). Participated in developing the StrikeXR project, focusing on AI behavior trees for NPCs, state management, and multiplayer synchronization using Netcode for GameObjects (NGO).'
         },
         {
             year: '2024',
@@ -91,7 +91,7 @@ const About = () => {
                     {/* Cột phải: Đoạn văn giới thiệu ngắn gọn (2 paragraphs) */}
                     <div className={`md:col-span-8 lg:col-span-7 space-y-6 leading-relaxed text-sm md:text-base ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'} pt-2 md:pt-14`}>
                         <p>
-                            Hi, I'm <span className="font-bold text-purple-400">Nguyen Tien Manh</span> — a final-year IT student at PTIT and a passionate Unity Game Developer.
+                            Hi, I'm <span className="font-bold text-purple-400">Nguyen Tien Manh</span> — a final-year student majoring in Application Development at PTIT and a passionate Unity Game Developer.
                             With hands-on experience spanning from game outsourcing at <b>Kim Software Solutions</b> to enterprise XR development at <b>Viettel High Tech (VHT)</b>,
                             I have honed my skills across the full game development pipeline.
                             My expertise lies in C#, Unity, and .NET, where I handle everything from implementing core gameplay features and integrating third-party plugins to managing complex multiplayer synchronization.
