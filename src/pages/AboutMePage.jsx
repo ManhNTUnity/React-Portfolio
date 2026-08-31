@@ -16,6 +16,11 @@ const About = () => {
     const growthJourney = [
         {
             year: '2026',
+            title: 'Unity Developer (WEUP Game Studio)',
+            description: 'Started in June 2026. Developing and building Casual, Puzzle, and Simulation games for mobile platforms. Collaborating closely with Game Design and Art teams to deliver compelling user experiences.'
+        },
+        {
+            year: '2026',
             title: 'XR & Enterprise Dev (VHT)',
             description: 'Interned at Viettel High Tech (02/2026 - 05/2026). Participated in developing the StrikeXR project, focusing on AI behavior trees for NPCs, state management, and multiplayer synchronization using Netcode for GameObjects (NGO).'
         },
@@ -33,9 +38,9 @@ const About = () => {
 
     // 3. Dữ liệu Current Focus (Cập nhật Tiếng Anh)
     const currentFocus = [
-        'Continuously researching and mastering new game development technologies, system architectures, and performance optimization techniques.',
+        'Continuously researching and mastering game development technologies, while expanding my knowledge in product strategy and resource management.',
         'Enhancing soft skills and cross-functional collaboration, focusing on effective communication with Game Design, Art, and QA teams to bridge the gap between creative vision and technical execution.',
-        'Refining my leadership mindset and clean code practices to steadily pave the way toward a Tech Lead role.'
+        'Refining my product mindset and management skills to steadily pave the way toward a Product Owner role, focusing on clear roadmaps and structured workflows.'
     ];
 
     return (
@@ -91,15 +96,15 @@ const About = () => {
                     {/* Cột phải: Đoạn văn giới thiệu ngắn gọn (2 paragraphs) */}
                     <div className={`md:col-span-8 lg:col-span-7 space-y-6 leading-relaxed text-sm md:text-base ${theme === 'dark' ? 'text-gray-300' : 'text-gray-700'} pt-2 md:pt-14`}>
                         <p>
-                            Hi, I'm <span className="font-bold text-purple-400">Nguyen Tien Manh</span> — a final-year student majoring in Application Development at PTIT and a passionate Unity Game Developer.
-                            With hands-on experience spanning from game outsourcing at <b>Kim Software Solutions</b> to enterprise XR development at <b>Viettel High Tech (VHT)</b>,
-                            I have honed my skills across the full game development pipeline.
-                            My expertise lies in C#, Unity, and .NET, where I handle everything from implementing core gameplay features and integrating third-party plugins to managing complex multiplayer synchronization.
+                            Hi, I'm <span className="font-bold text-purple-400">Nguyen Tien Manh</span> — a passionate Unity Game Developer based in Vietnam.
+                            My journey in game and interactive development has taken me through diverse environments, from outsourcing projects to enterprise XR solutions, and currently, I'm bringing ideas to life at <b>WEUP Game Studio</b>.
+                            I specialize in C#, Unity, and .NET, tackling everything from core gameplay mechanics to complex multiplayer synchronization.
                         </p>
                         <p>
-                            Beyond writing syntax, I care deeply about software architecture, clean code principles, and performance optimization.
-                            My ultimate goal is to become a <span className="font-bold text-cyan-400">Tech Lead</span> who not only designs robust and scalable game systems but also bridges the technical execution with the creative visions of Game Design and Art teams.
-                            I build tools, connections, and intentional tech.
+                            While my core expertise lies in technical execution, my broader professional ambition is to step into the role of a <span className="font-bold text-cyan-400">Product Owner</span>.
+                            I am highly passionate about product strategy, resource management, and fostering cross-functional collaboration.
+                            My objective is to bridge the gap between engineering, art, and game design, guiding cohesive teams to develop not only scalable systems but also compelling user experiences.
+                            I focus on building clear roadmaps, structured workflows, and impactful digital solutions.
                         </p>
                     </div>
                 </div>
