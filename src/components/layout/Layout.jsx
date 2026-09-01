@@ -48,9 +48,12 @@ const Layout = ({ children }) => {
             }`}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
 
-                    {/* Logo TM */}
-                    <Link to="/" className="text-2xl font-black bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent tracking-wider hover:scale-105 transition-transform">
-                        TM
+                    {/* Logo */}
+                    <Link to="/" className="flex items-center gap-2 hover:scale-105 transition-transform">
+                        <img src="/images/web-icon.png" alt="Logo" className="w-8 h-8 md:w-10 md:h-10 object-contain rounded-lg" />
+                        <span className="text-2xl font-black bg-gradient-to-r from-purple-500 to-cyan-400 bg-clip-text text-transparent tracking-wider">
+                            TM
+                        </span>
                     </Link>
 
                     {/* Menu Desktop */}
