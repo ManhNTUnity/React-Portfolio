@@ -1,5 +1,56 @@
 export const projects = [
     {
+        id: 6,
+        title: "Egg Snatchers: Animal Run",
+        year: "2026",
+        description: "A 3D mobile game where players build speed on treadmills, steal eggs from boss-guarded nests across six biome maps, and hatch them into coin-generating pets. Built from scratch in four weeks.",
+
+        mainTasks: [
+            "Built the core gameplay loop from scratch: egg stealing, carrying, incubation, pet income, and nest-guarding bosses.",
+            "Developed 4 self-playing NPC agents with a weighted-scoring decision brain and per-agent personality traits.",
+            "Optimized mobile rendering by cutting draw-call batches with a custom vertex-color baking tool and shader."
+        ],
+        teamSize: "1",
+        duration: "4 weeks (October 2026 - November 2026)",
+        platform: "Android, iOS",
+
+        features: [
+            "Egg Stealing & Boss Chases",
+            "Real-time Egg Incubation",
+            "Self-playing NPC Opponents",
+            "Idle Pet Income & Fusion",
+            "11-language Localization"
+        ],
+        technologies: [
+            "Unity 6, C#, URP",
+            "Cinemachine, Input System, DOTween",
+            "AppLovin MAX, Google AdMob",
+            "Firebase, Adjust, Facebook SDK"
+        ],
+        designPatterns: [
+            "Observer (ScriptableObject Event Channels)",
+            "Service Facade",
+            "Object Pooling",
+            "State Machine",
+            "Singleton"
+        ],
+
+        // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
+        videoUrl: "",
+
+        screenshotColumns: 1,
+        screenshots: [
+            "/images/eggheist/eggheist1.jpg",
+            "/images/eggheist/eggheist2.jpg",
+            "/images/eggheist/eggheist3.jpg",
+            "/images/eggheist/eggheist4.jpg",
+            "/images/eggheist/eggheist5.jpg",
+            "/images/eggheist/eggheist6.jpg",
+            "/images/eggheist/eggheist7.jpg",
+            "/images/eggheist/eggheist8.jpg",
+        ]
+    },
+    {
         id: 1,
         title: "Divine Intervention Chess",
         year: "2024 - 2025",
