@@ -51,6 +51,51 @@ export const projects = [
         ]
     },
     {
+        id: 7,
+        title: "Chicken Prankster: Farm Chaos",
+        year: "2026",
+        description: "A first-person 3D sandbox prank game on Android where players control a mischievous chicken in an open farm, using physics-based items and wacky weapons to prank reactive NPCs, complete missions, and play in-world minigames.",
+
+        mainTasks: [
+            "Developed the NPC AI system for diverse human and animal characters with custom NavMesh pathfinding and ragdoll recovery.",
+            "Built the core prank gameplay loop, including missions, interactable props, special-effect weapons, Gacha economy, and in-world minigames.",
+            "Optimized mobile rendering performance, resolved device ANR issues, and reduced build size using custom Editor tools.",
+            "Integrated multi-network ad mediation, in-game 3D ads, and Firebase analytics."
+        ],
+        teamSize: "2",
+        duration: "3.5 months (June 2026 - October 2026)",
+        platform: "Android",
+
+        features: [
+            "Sandbox Prank & Mission System",
+            "Reactive NPC AI & Ragdoll Physics",
+            "Wacky Weapons & Gacha Progression",
+            "In-world Arcade Minigames",
+            "Multi-language Localization"
+        ],
+        technologies: [
+            "Unity, C#, URP, VContainer, UniTask",
+            "NavMesh, Cinemachine, DOTween, Spine",
+            "Unity Localization, Addressables",
+            "AppLovin MAX, Google AdMob, Adverty, Firebase, Adjust"
+        ],
+        designPatterns: [
+            "Dependency Injection",
+            "State Machine & Strategy",
+            "Observer",
+            "Object Pooling"
+        ],
+
+        // TODO: Cập nhật link video YouTube hoặc Google Drive tại đây
+        videoUrl: "",
+
+        screenshotColumns: 1,
+        screenshots: [
+            // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
+            "/images/chicken-prankster/chicken-prankster1.jpg"
+        ]
+    },
+    {
         id: 1,
         title: "Divine Intervention Chess",
         year: "2024 - 2025",
