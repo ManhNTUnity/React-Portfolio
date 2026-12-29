@@ -12,6 +12,30 @@ const ProjectHighlights = () => {
 
     const featuredProjects = [
         {
+            id: 7,
+            title: 'Chicken Prankster: Farm Chaos',
+            description: 'First-person 3D sandbox prank game on Android with custom NavMesh NPC AI, ragdoll recovery, VContainer DI, in-world minigames, and mobile ANR/build optimization.',
+            genre: '3D Sandbox / Prank',
+            teamSize: '2',
+            period: '06/2026 - 10/2026',
+            tech: ['Unity', 'VContainer', 'UniTask', 'NavMesh'],
+            link: '/projects/7',
+            gradient: 'from-amber-500 to-orange-600',
+            isInternal: true
+        },
+        {
+            id: 6,
+            title: 'Egg Snatchers: Animal Run',
+            description: '3D mobile game built solo in four weeks featuring self-playing NPC agents, real-time egg incubation, custom vertex-color baking optimization, and 11-language localization.',
+            genre: '3D Action / Idle',
+            teamSize: '1',
+            period: '10/2026 - 11/2026',
+            tech: ['Unity 6', 'URP', 'Cinemachine', 'AppLovin MAX'],
+            link: '/projects/6',
+            gradient: 'from-emerald-500 to-cyan-500',
+            isInternal: true
+        },
+        {
             id: 1,
             title: 'Divine Intervention Chess',
             description: 'Built UI components and core Puzzle mechanics for a multi-platform chess game. Implemented deployment pipelines for WebGL, Android, and iOS while utilizing robust design patterns.',
@@ -21,30 +45,6 @@ const ProjectHighlights = () => {
             tech: ['Unity', 'PlayFab', 'Photon PUN', 'Facebook Auth'],
             link: 'https://diinterplay.com',
             gradient: 'from-blue-600 to-cyan-600'
-        },
-
-        {
-            id: 2,
-            title: 'HotDog Bush',
-            description: 'Maintained and optimized a popular time-management arcade game. Resolved critical stability issues, integrated IVMetrics for analytics, and collaborated on cross-platform debugging.',
-            genre: 'Arcade',
-            teamSize: '1',
-            period: '07/2025 - 10/2025',
-            tech: ['Unity', 'IVMetrics', 'IAP', 'AppLovin'],
-            link: 'https://play.google.com/store/apps/details?id=air.com.bigwigmedia.hotdogbush',
-            gradient: 'from-amber-500 to-red-600'
-        },
-        {
-            id: 3,
-            title: 'StrikerXR',
-            description: 'Developed NPC AI logic and state management for a Mixed Reality project. Implemented multiplayer synchronization ensuring consistent NPC behaviors across networked sessions.',
-            genre: 'Mixed Reality / Multiplayer',
-            teamSize: '3',
-            period: '02/2026 - 05/2026',
-            tech: ['Unity', 'Netcode (NGO)', 'MetaXR SDK'],
-            link: '/projects/3',
-            gradient: 'from-purple-600 to-fuchsia-600',
-            isInternal: true
         },
     ];
 
