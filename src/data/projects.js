@@ -91,8 +91,13 @@ export const projects = [
 
         screenshotColumns: 1,
         screenshots: [
-            // TODO: Thêm đường dẫn ảnh thực tế của game tại đây
-            "/images/chicken-prankster/chicken-prankster1.jpg"
+            "/images/chicken-prankster/chicken-prankster1.jpg",
+            "/images/chicken-prankster/chicken-prankster2.jpg",
+            "/images/chicken-prankster/chicken-prankster3.jpg",
+            "/images/chicken-prankster/chicken-prankster4.jpg",
+            "/images/chicken-prankster/chicken-prankster5.jpg",
+            "/images/chicken-prankster/chicken-prankster6.jpg",
+            "/images/chicken-prankster/chicken-prankster7.jpg"
         ]
     },
     {
